@@ -19,7 +19,7 @@ h1{
     text-transform: capitalize;
 }
 
-#focim{
+.focim{
     border-bottom: 1pt solid #272f32;
 }
 
@@ -37,17 +37,17 @@ img{
     width: 300px;
 }
 
-#elefant_es_krokodil{
+.elefant_es_krokodil{
     float: left;
     border: 1pt solid gray;
     padding: 2pt;
 }
-#farol_logo_elefant{
+.farol_logo_elefant{
     float: right;
     border: 1pt solid gray;
     padding: 2pt;
 }
-#saras_elefant{
+.saras_elefant{
     float: left;
     border: 1pt solid gray;
     padding: 2pt;
