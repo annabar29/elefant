@@ -1,0 +1,57 @@
+body{
+    background-image: url("kepek/hatterem3.jpg");
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: #272f32 ;
+    width: 600pt;
+    padding: 10pt;
+    margin: auto;
+}
+
+.main{
+    background-color: rgb(241, 239, 237);
+    padding: 10pt;
+}
+
+h1{
+    font-family: "Showcard Gothic";
+    font-size: 20pt;
+    letter-spacing: 5pt;
+    text-transform: capitalize;
+}
+
+#focim{
+    border-bottom: 1pt solid #272f32;
+}
+
+h2{
+    font-family: "Showcard Gothic";
+    text-transform: capitalize;
+}
+
+p{
+    text-align: justify;
+}
+
+img{
+    margin: 10pt;
+    width: 300px;
+}
+
+#elefant_es_krokodil{
+    float: left;
+    border: 1pt solid gray;
+    padding: 2pt;
+}
+#farol_logo_elefant{
+    float: right;
+    border: 1pt solid gray;
+    padding: 2pt;
+}
+#saras_elefant{
+    float: left;
+    border: 1pt solid gray;
+    padding: 2pt;
+}
+.clear{
+    clear: both;
+}
